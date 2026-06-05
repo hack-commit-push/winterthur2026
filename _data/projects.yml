@@ -63,6 +63,8 @@
         - EN
         - IT
   contributions:
+    - https://github.com/assertj/assertj/pull/4276
+    - https://github.com/assertj/assertj/pull/4277
 - name: Lux (Rust)
   url: https://github.com/lumen-oss/lux/
   description: A luxurious and fast package manager for Lua
